@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 // Busca o código dos microsserviços no repositório Git
-                git branch: 'main', url: 'https://github.com/grupo15-fiap/vinheria-agnello-microsservicos.git'
+                git branch: 'main', url: 'https://github.com/GabrielFMontoni/vinheria-agnello-microsservicos.git'
             }
         }
 
